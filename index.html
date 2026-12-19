@@ -1,1 +1,54 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <!--WELCOME MESSAGE-->
+    <section class="js-feature">
+        <h2 id="welcomeMessage"></h2>
+    </section>
+
+
+    <!-- ARK MODE-->
+    <section class="js-feature">
+        <h2>Website Theme</h2>
+        <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    </section>
+
+
+    <!--DIGITAL CLOCK-->
+    <section class="js-feature">
+        <h2>Current Time</h2>
+        <p id="digitalClock"></p>
+    </section>
+
+
+    <!--CHARACTER COUNTER-->
+    <section class="js-feature">
+        <h2>Leave a Message</h2>
+        <textarea id="messageBox"placeholder="Type your message here..."></textarea>
+        <p id="characterCount">Characters typed: 0</p>
+    </section>
+
+
+    <!--SHOW / HIDE CONTENT-->
+    <section class="js-feature">
+        <h2>More About Me</h2>
+        <button onclick="toggleContent()"> Show / Hide More </button>
+        <p id="extraContent" style="display: none;">
+            Welcome to my Java Practice website!
+        </p>
+    </section>
+
+    <!-- JAVASCRIPT-->
+    <script src="JS/script.js" defer></script>
+
+</body>
+</html>
